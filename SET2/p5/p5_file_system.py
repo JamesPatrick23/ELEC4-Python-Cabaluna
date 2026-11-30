@@ -5,6 +5,40 @@
 # Date: November 30, 2026
 
 
+# Main Menu
+def main():
+    load_records()
+
+    while True:
+        print("\n===== STUDENT INFORMATION SYSTEM =====")
+        print("[1] Add Student")
+        print("[2] Display All Students")
+        print("[3] Search Student by ID")
+        print("[4] Update Student Information")
+        print("[5] Exit")
+
+        choice = input("Enter your choice: ").strip()
+
+        if choice == "1":
+            add_student()
+
+        elif choice == "2":
+            display_students()
+
+        elif choice == "3":
+            search_student()
+
+        elif choice == "4":
+            update_student()
+
+        elif choice == "5":
+            print("Thank you for using the Student Information System!")
+            break
+
+        else:
+            print("Invalid choice. Please select from 1 to 5.")
+
+
 # List to store student records
 students = []
 
@@ -190,40 +224,6 @@ def update_student():
                 return
 
     print("Error: Student ID not found.")
-
-
-# Main menu
-def main():
-    load_records()
-
-    while True:
-        print("\n===== STUDENT INFORMATION SYSTEM =====")
-        print("[1] Add Student")
-        print("[2] Display All Students")
-        print("[3] Search Student by ID")
-        print("[4] Update Student Information")
-        print("[5] Exit")
-
-        choice = input("Enter your choice: ").strip()
-
-        if choice == "1":
-            add_student()
-
-        elif choice == "2":
-            display_students()
-
-        elif choice == "3":
-            search_student()
-
-        elif choice == "4":
-            update_student()
-
-        elif choice == "5":
-            print("Thank you for using the Student Information System!")
-            break
-
-        else:
-            print("Invalid choice. Please select from 1 to 5.")
 
 
 # Run the program
