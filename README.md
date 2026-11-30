@@ -79,23 +79,23 @@ python SET2/p8/p8_inheritance.py
 
 ## Screenshots
 
-Screenshots of the actual program outputs are saved in the `screenshots` folder of each activity.
+The following screenshots show the actual outputs of each Python activity.
 
 ### P5 – Student Information File System
 
-[P5 Output](https://github.com/JamesPatrick23/ELEC4-Python-Cabaluna/blob/set-2/SET2/p5/screenshots/screenshot_p5.png)
+![P5 Output](SET2/p5/screenshots/screenshot_p5.png)
 
 ### P6 – Recursion Toolkit
 
-[P6 Output](https://github.com/JamesPatrick23/ELEC4-Python-Cabaluna/blob/set-2/SET2/p6/screenshots/screenshot_p6.png)
+![P6 Output](SET2/p6/screenshots/screenshot_p6.png)
 
 ### P7 – Student Management System with Classes
 
-[P7 Output](https://github.com/JamesPatrick23/ELEC4-Python-Cabaluna/blob/set-2/SET2/p7/screenshots/screenshot_p7.png)
+![P7 Output](SET2/p7/screenshots/screenshot_p7.png)
 
 ### P8 – Inheritance and Polymorphism
 
-[P8 Output](https://github.com/JamesPatrick23/ELEC4-Python-Cabaluna/blob/set-2/SET2/p8/screenshots/screenshot_p8.png)
+![P8 Output](SET2/p8/screenshots/screenshot_p8.png)
 
 ---
 
@@ -122,5 +122,4 @@ Through these activities, I learned how to:
 ---
 
 **ELEC 4 – Python Programming**  
-College of Computing Sciences  
 Information Technology Department
